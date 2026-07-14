@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ExoCortx support
+    url: https://www.exocortx.app/support
+    about: Get help without posting private information in a public issue.
+  - name: Security or privacy report
+    url: mailto:support@exocortx.app?subject=Security%20Report
+    about: Report sensitive issues privately. Do not use a public issue.
